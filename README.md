@@ -1,6 +1,6 @@
 # Unity-Material-Learning
 ## Description
-This is a material study record used for course assignment. All tutorials / assets comes from Unity Learn Website, Unity Asset Store, and OpenGameArt.org
+This is a material study record used for a course assignment. All tutorials / assets come from Unity Learn Website, Unity Asset Store, and OpenGameArt.org
 ## What do I learn
 Understood the complete rendering pipeline from Mesh → Material → Shader → Render Pipeline, and how the physics of lighting influences material parameter settings.
 
