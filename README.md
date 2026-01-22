@@ -2,7 +2,7 @@
 ## Description
 This is a material study record used for a course assignment. All tutorials / assets come from Unity Learn Website, Unity Asset Store, and OpenGameArt.org
 ## What do I learn
-Understood the complete rendering pipeline from Mesh → Material → Shader → Render Pipeline, and how the physics of lighting influences material parameter settings.
+Understood the complete rendering pipeline from Mesh → Material → Shader → Render Pipeline, and how the physics of lighting influences material parameter settings. 
 
 For more details, here is my study note: 
 - [English](Note/GameDesign/Introduction%20to%20Renderers%20and%20Materials.md)
